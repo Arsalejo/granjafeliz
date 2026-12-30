@@ -1707,4 +1707,4 @@ function loop(ms){requestAnimationFrame(loop);const dt=Math.min(.05,(ms-last)/10
  const sp=sun.position.clone().set(-30,22,-60).project(cam);PU.sp.value.set(sp.x*.5+.5,sp.y*.5+.5);PU.ray.value=sp.z<1?(1-k)*(1-danger*.5):0;PU.t.value=(ms/1000)%10;
  ren.setRenderTarget(rt);ren.render(scene,cam);ren.setRenderTarget(null);ren.render(pScene,ocam);}
 requestAnimationFrame(loop);
-</script></body></html>
+</script></body></html> 
